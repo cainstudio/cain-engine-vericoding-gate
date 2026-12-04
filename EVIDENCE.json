@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-engine-vericoding-gate",
+ "component": "vericoding-gate",
+ "description": "VeriCoding gate: compile and verify generated code against a spec",
+ "recorded_at": "2026-12-04T12:16:48.871775Z",
+ "command": "python3 -m pytest -q vericoding-gate",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "============================== 9 passed in 1.36s ===============================",
+ "evidence_sha256": "5ba310e304d31e8cd681589fa63edf9db68420fa77728f03ed1129540d6d9593",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
